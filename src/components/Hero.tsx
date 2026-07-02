@@ -77,7 +77,7 @@ export default function Hero() {
               className="font-sans text-5xl md:text-7xl font-extrabold tracking-tight text-white mb-6 leading-[1.08] mt-12"
               id="hero-title"
             >
-              Hi, Saya <span className="text-blue-400 font-medium font-mono border-b border-zinc-800 pb-1">Reza Fahlevi Khuzaini</span>, 
+              Hi, Saya <span className="text-yellow-400 font-medium font-mono border-b border-zinc-800 pb-1">Reza Fahlevi Khuzaini</span>, 
             </motion.h1>
 
             {/* Narrative / Context */}
